@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "tanggapan": {
+      ".read": true,
+      "$id": {
+        ".write": "!data.exists() && newData.exists()",
+        ".validate": "newData.hasChildren(['pesan', 'waktu'])",
+        "pesan": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 500" },
+        "waktu": { ".validate": "newData.isNumber()" },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

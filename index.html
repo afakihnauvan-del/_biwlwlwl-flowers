@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You 🌹</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="kanvasBunga" aria-hidden="true"></canvas>
+
+  <section id="login" class="layar aktif">
+    <div class="kartu">
+      <h1>hayolo, apa kode nyaa</h1>
+      <div id="titikPin" class="titik-pin"><span></span><span></span><span></span><span></span></div>
+      <p id="pesanPin" class="pesan-pin" aria-live="polite"></p>
+      <div id="keypad" class="keypad"></div>
+    </div>
+  </section>
+
+  <section id="kejutan" class="layar">
+    <h2 class="judul">i have something for you</h2>
+    <p class="nama">from <b id="namaDari"></b></p>
+    <button id="amplop" class="amplop" aria-label="Buka amplop">
+      <span class="badan"></span>
+      <span class="kertas"></span>
+      <span class="depanAmplop"></span>
+      <span class="tutup">
+        <svg viewBox="0 0 120 70" fill="none" stroke="#6f7a55" stroke-width="1.6" stroke-linecap="round">
+          <path d="M60 64C58 44 52 28 40 14M60 64C62 42 66 24 64 8M60 64C68 46 80 34 94 28"/>
+          <g fill="#8c9670" stroke="none">
+            <ellipse cx="76" cy="38" rx="8" ry="3.5" transform="rotate(-50 76 38)"/>
+            <ellipse cx="88" cy="36" rx="8" ry="3.5" transform="rotate(15 88 36)"/>
+            <ellipse cx="50" cy="38" rx="8" ry="3.5" transform="rotate(20 50 38)"/>
+          </g>
+          <g fill="#9a3344" stroke="none"><circle cx="40" cy="14" r="6"/><circle cx="48" cy="22" r="4"/><circle cx="64" cy="9" r="6"/><circle cx="94" cy="28" r="5"/></g>
+        </svg>
+      </span>
+      <span class="segel">♥</span>
+    </button>
+    <p class="nama">for <b id="namaUntuk"></b></p>
+    <p class="arahan">pencet amplopnya yaa</p>
+  </section>
+
+  <section id="surat" class="layar">
+    <article class="kertas-surat">
+      <h2 id="judulSurat"></h2>
+      <p id="isiSurat"></p>
+      <p id="pengirim" class="pengirim"></p>
+      <small id="petunjuk">ketuk surat buat tampilin semua</small>
+    </article>
+
+    <div class="kartu">
+      <h3>tanggapan mu</h3>
+      <form id="formTanggapan">
+        <textarea id="inputTanggapan" maxlength="500" rows="4" placeholder="tulis di sini yaa..." required></textarea>
+        <p class="catatan">tanggapan ini bisa dibaca siapa aja yang buka web ini</p>
+        <button type="submit" class="tombol">kirim</button>
+      </form>
+      <p id="status" class="catatan" aria-live="polite"></p>
+      <ul id="daftar"></ul>
+    </div>
+  </section>
+
+  <script src="pesan.js"></script>
+  <script src="fx.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
